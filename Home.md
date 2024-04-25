@@ -5,12 +5,12 @@
 Markdown: [Tutorial](https://www.markdowntutorial.com/)
 
 - [Italic and bold](https://github.com/simunpat/Studieteknik/blob/main/Italic%20and%20Bold.md)
-- Headers
-- Links
-- Images
-- Blockquotes
-- Lists
-- Paragraphs
+- [Headers](https://github.com/simunpat/Studieteknik/blob/main/Headers.md)
+- [Links](https://github.com/simunpat/Studieteknik/blob/main/Links.md)
+- [Images](https://github.com/simunpat/Studieteknik/blob/main/Images.md
+- [Blockquotes](https://github.com/simunpat/Studieteknik/blob/main/Blockquotes.md)
+- [Lists](https://github.com/simunpat/Studieteknik/blob/main/Lists.md)
+- [Paragraphs](https://github.com/simunpat/Studieteknik/blob/main/Paragraphs.md)
 
 
 
