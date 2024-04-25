@@ -24,3 +24,12 @@ Softwareudviklningsmodeller
       - Her er der tale om et firma, der laver et spil, som de forventer bliver en stor success. Det vil sige at du har blandt andet et udviklingshold og du har game testers. Her er det smart hvis udviklingsholdet er omstillingsparat efter feedback fra game testers eller efter ordrer fra direktionen.
     - Scenarie 3
       - Et firma skal udvikle en app, som en gruppe af befolkingen skal bruge. Her er det smart at bruge Agile modellen, da appen hurtigere kan komme ud og kunderne hurtigere kan bruge den. 
+
+
+- Øvelse 2
+    - Agile 'Lean'
+      - Er som Agile, men man skærer forskelligt bort. Måske dropper man morgenmødet eller man dropper sprints nogle uger
+    - Agile 'Crystal'
+      - Crystal minder meget om Scrum, men det er udviklererne, som bestemmer hvornår holdet skal mødes, hvor ofte man mødes med kunden o.s.v.
+    - Findes der andre agile metoder?
+      - Kanban, Scrum, Extreme Programming (XP), Feature Driven Development (FDD)
