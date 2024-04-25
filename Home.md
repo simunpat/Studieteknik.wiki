@@ -4,6 +4,13 @@
 
 Markdown: [Tutorial](https://www.markdowntutorial.com/)
 
+- [Italic and bold](https://github.com/simunpat/Studieteknik/blob/main/Italic%20and%20Bold.md)
+- Headers
+- Links
+- Images
+- Blockquotes
+- Lists
+- Paragraphs
 
 
 
