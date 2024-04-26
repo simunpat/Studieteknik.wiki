@@ -37,7 +37,7 @@ Softwareudviklningsmodeller
 
 ![image](https://github.com/simunpat/Studieteknik/assets/121814687/627c0202-bfb5-4bbc-8603-89166aa380c0)
 
-![image](https://github.com/simunpat/Studieteknik/assets/121814687/6ca85bb1-0500-4297-854d-0352749a770f)
+![image](https://github.com/simunpat/Studieteknik/assets/121814687/aa1869f1-1b21-4f54-a51b-10e53975941a)
 
 ![image](https://github.com/simunpat/Studieteknik/assets/121814687/6189b020-59ac-427e-ba2a-6f587497fdcc)
 
