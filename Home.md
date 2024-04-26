@@ -35,6 +35,8 @@ Softwareudviklningsmodeller
       - Kanban, Scrum, Extreme Programming (XP), Feature Driven Development (FDD)
 
 
+## Use case
+
 ![image](https://github.com/simunpat/Studieteknik/assets/121814687/627c0202-bfb5-4bbc-8603-89166aa380c0)
 
 ![image](https://github.com/simunpat/Studieteknik/assets/121814687/17c9bd01-5a32-40d2-a5aa-95da4d900210)
