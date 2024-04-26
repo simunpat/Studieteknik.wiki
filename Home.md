@@ -33,3 +33,6 @@ Softwareudviklningsmodeller
       - Crystal minder meget om Scrum, men det er udviklererne, som bestemmer hvornår holdet skal mødes, hvor ofte man mødes med kunden o.s.v.
     - Findes der andre agile metoder?
       - Kanban, Scrum, Extreme Programming (XP), Feature Driven Development (FDD)
+
+
+![image](https://github.com/simunpat/Studieteknik/assets/121814687/627c0202-bfb5-4bbc-8603-89166aa380c0)
