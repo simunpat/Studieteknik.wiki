@@ -59,5 +59,5 @@
 
 ### Rapportskrivning
 
-- [Forside](https://docs.google.com/document/d/1aXdbZJNCwkDSsmnVhmwlen45x62eVVHI0jniVolpMhA)
+- [Forside](https://docs.google.com/document/d/1aXdbZJNCwkDSsmnVhmwlen45x62eVVHI0jniVolpMhA/edit?usp=sharing)
 - [Rapport (Valg af overskrifter)](https://docs.google.com/document/d/1RkkVFGTjoKvTfIFmUewQ4VHWGTfjJo26i2qQQ1-9A0A/edit?usp=sharing)
