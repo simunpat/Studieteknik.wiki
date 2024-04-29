@@ -14,7 +14,7 @@
 
 
 
-Softwareudviklningsmodeller
+### Softwareudviklningsmodeller
 
 - Øvelse 1
     - Scenarie 1
@@ -35,7 +35,7 @@ Softwareudviklningsmodeller
       - Kanban, Scrum, Extreme Programming (XP), Feature Driven Development (FDD)
 
 
-## Use case
+### Use case
 
 ![image](https://github.com/simunpat/Studieteknik/assets/121814687/627c0202-bfb5-4bbc-8603-89166aa380c0)
 
@@ -46,17 +46,17 @@ Softwareudviklningsmodeller
 ![image](https://github.com/simunpat/Studieteknik/assets/121814687/3055ddf2-d196-402d-af53-ffe4eea3d6ab)
 
 
-## Backlog
+### Backlog
 
 - [Product Backlog](https://github.com/simunpat/Studieteknik/blob/main/Product%20Backlog.png)
 - [Sprint Board](https://github.com/users/simunpat/projects/3)
 
-## User stories
+### User stories
 
 - Brugeren starter app op. Appen forbindes med backend og henter data.
 - Brugeren starter app op. Brugeren kommer ind på en start side.
 - Brugeren vælger om de vil søge efter en elev, lærer eller et fag og kommer ind på den tilsvarende side med et søgefelt.
 
-## Rapportskrivning
+### Rapportskrivning
 
 - [Forside](https://docs.google.com/document/d/1aXdbZJNCwkDSsmnVhmwlen45x62eVVHI0jniVolpMhA/edit)
