@@ -49,7 +49,7 @@ Softwareudviklningsmodeller
 ## Backlog
 
 - [Product Backlog](https://github.com/simunpat/Studieteknik/blob/main/Product%20Backlog.png)
-- Sprint Board
+- [Sprint Board](https://github.com/users/simunpat/projects/3)
 
 ## User stories
 
