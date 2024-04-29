@@ -56,3 +56,7 @@ Softwareudviklningsmodeller
 - Brugeren starter app op. Appen forbindes med backend og henter data.
 - Brugeren starter app op. Brugeren kommer ind på en start side.
 - Brugeren vælger om de vil søge efter en elev, lærer eller et fag og kommer ind på den tilsvarende side med et søgefelt.
+
+## Rapportskrivning
+
+- [Forside](https://docs.google.com/document/d/1aXdbZJNCwkDSsmnVhmwlen45x62eVVHI0jniVolpMhA/edit)
