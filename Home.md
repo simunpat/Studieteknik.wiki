@@ -53,4 +53,6 @@ Softwareudviklningsmodeller
 
 ## User stories
 
-- 
+- Som frontend udvikler ønsker jeg forbinde appens frontend til backenden.
+- Som frontend udvikler ønsker jeg at lave en hovedmenu, således at brugerne kan bruge appen.
+- Som frontend udvikler ønsker jeg at lave en side for søgning til søgning af elev, lærer og fag.
